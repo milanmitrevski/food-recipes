@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: gray;
+  font-weight: 400;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.app {
+  width: 70%;
+  padding: 20px 20px;
+  margin: 2rem auto;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2rem;
+}
+
+.navigation input {
+  border-radius: 20px;
+  padding: 10px 20px;
+  background-color: wheat;
+  font-size: 2rem;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.loading-text {
+  font-size: large;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.nothing {
+  font-size: large;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.recipes {
+  margin: 40px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.recipe-item {
+  border: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  width: 22rem;
+  gap: 20px;
+  background: gainsboro;
+  border-radius: 8px;
+  overflow: hidden;
+  gap: 1rem;
+  padding: 8px;
+}
+
+.img-container {
+  height: 12rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: block;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.recipe-item img {
+  width: 100%;
+  display: block;
+}
+
+.recipe-item span {
+  font-size: 12px;
+}
+
+.recipe-item h3 {
+  font-size: 1.3rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.recipe-item a {
+  font-size: 1.5rem;
+  border: 2px solid black;
+  border-radius: 4px;
+  color: white;
+  background-color: black;
+  padding: 2px 3px;
+}
+
+.details-container {
+  width: 900px;
+  gap: 4rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: auto;
+  margin-top: 6rem;
+}
+
+.details-img {
+  overflow: hidden;
+  height: 30rem;
+}
+
+.details-img img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.publisher {
+  font-size: 1.5rem;
+}
+
+.details-container h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  padding-top: 1rem;
+}
+
+.details-text h4 {
+  font-size: 2rem;
+}
+
+.details-text button {
+  border-radius: 1rem;
+  cursor: pointer;
+  color: white;
+  background-color: black;
+  padding: 4px 6px;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.list {
+  font-size: 2rem;
+  list-style: none;
+}
